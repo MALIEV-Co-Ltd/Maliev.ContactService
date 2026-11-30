@@ -52,7 +52,7 @@ public sealed class WorkflowContractTests
         Assert.Contains("workflow_call:", text);
         Assert.Contains("name: validate", text);
         Assert.Contains("actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1", text);
-        Assert.Contains("actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68", text);
+        Assert.Contains("actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73", text);
         Assert.Contains("repository: MALIEV-Co-Ltd/Maliev.Aspire", text);
         Assert.Contains("ref: 01d506203763b914e237268a8746f1406423df86", text);
         Assert.Contains("repository: MALIEV-Co-Ltd/Maliev.MessagingContracts", text);
